@@ -3,7 +3,7 @@ import streamlit as st
 import cv2
 from PIL import Image
 import numpy as np
-with open(r"C:\Users\spred\Documents\files\Mnist.pkl",'rb') as f:
+with open("Mnist.pkl",'rb') as f:
     model = pickle.load(f)
 st.title(":red[Digit Detector: An ML-Based Web App]")
 st.subheader(':green[Upload Your Handwritten Digit Image]')
